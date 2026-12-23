@@ -1,4 +1,30 @@
-# ConduzAPP — TCC
+# ConduzAPP
+
+**Agendamento de aulas práticas de direção · TCC de Sistemas de Informação · UniFOA, 2026**
+
+O ConduzAPP permite que o aluno compare instrutores, consulte horários e agende uma ou duas aulas. O instrutor organiza a agenda, aceita os pedidos e confirma o início de cada aula. Os pagamentos são simulados.
+
+## Minha participação
+
+Sou [Jhuan Pablo](https://github.com/jhuanpbm) e desenvolvi o ConduzAPP com dois colegas. Participei da definição dos requisitos, do desenho das telas, da programação e dos testes. Este é o meu fork do [repositório original da equipe](https://github.com/Samuellima1704/ConduzAPP).
+
+Uma das ideias que propus foi **confirmar o início da aula com um código de seis dígitos**. Precisávamos distinguir uma reserva aceita de uma aula que já começou. Na solução que implementamos, o aluno mostra o código no encontro e o instrutor o valida no aplicativo. Para uma aula marcada às 14h, por exemplo, a confirmação fica disponível das 14h às 14h10.
+
+[Regra de confirmação](functions/start-code.js#L83-L127) · [Testes de permissões e horários](tests/features.test.cjs#L245-L337) · [Mais detalhes do projeto](https://github.com/jhuanpbm/jhuanpbm/blob/main/projetos/conduz-app.md)
+
+## Do agendamento ao início da aula
+
+| Busca de instrutores | Escolha do horário | Confirmação pelo instrutor |
+| :---: | :---: | :---: |
+| <img src="docs/visual/revisao-final/02-home.jpg" height="320" alt="Aluno compara instrutores por região, veículo e preço"> | <img src="docs/visual/revisao-final/04-agendamento.jpg" height="320" alt="Seleção de dia e horário na agenda do instrutor"> | <img src="docs/visual/perfis-codigos/09-confirmacao-aberta-instrutor.png" height="320" alt="Instrutor informa o código de início dentro do prazo de dez minutos"> |
+
+*Telas de demonstração com dados fictícios.*
+
+## Tecnologias
+
+O aplicativo usa **React Native, Expo e TypeScript**. O **Firebase Authentication** gerencia o acesso, o **Cloud Firestore** armazena os dados e as **Cloud Functions em Node.js** aplicam as regras de agendamento.
+
+## Ambiente de desenvolvimento
 
 Aplicativo Expo/React Native com três perfis, Firebase local com dados persistentes e pagamentos simulados no backend.
 
